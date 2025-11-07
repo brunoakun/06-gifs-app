@@ -15,6 +15,24 @@ export const routes: Routes = [
         loadComponent: () => import('./gifs/pages/search/search').then((c) => c.SearchPage),
       },
       {
+        path: 'signals',
+        loadComponent: () => import('./gifs/pages/signals/signals').then((c) => c.SignalsPage),
+      },
+      {
+        path: 'dragonball',
+        loadComponent: () =>
+          import('./dragonball/pages/dragonball-page/dragonball-page').then(
+            (c) => c.DragonballPage
+          ),
+      },
+      {
+        path: 'dragonball-super',
+        loadComponent: () =>
+          import('./dragonball/pages/dragonball-super-page/dragonball-super-page').then(
+            (c) => c.DragonballSuperPage
+          ),
+      },
+      {
         path: '**',
         redirectTo: 'trending',
       },

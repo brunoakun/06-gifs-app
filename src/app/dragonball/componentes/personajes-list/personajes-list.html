@@ -1,0 +1,15 @@
+<h3>{{listNombre()}}</h3>
+<ul>
+  @for (item of personajes() ;track item.id){
+  <!-- solo personajes con poder > 1000 -->
+  @if(item.poder > 500){
+  <li>
+    <span>{{item.id}}</span> {{item.nombre}}
+    <strong [class.text-success]=" item.poder < 1000"
+            [class.text-danger]=" item.poder > 1000">({{item.poder}})</strong>
+  </li>
+  }@else{
+  <li> <span>{{item.id}}</span> Aquí hay uno con poco power...</li>
+  }
+  }
+</ul>

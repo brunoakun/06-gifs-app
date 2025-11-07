@@ -1,0 +1,55 @@
+<section class="mx-5 mt-2">
+
+  <h1 class="text-7xl text-cyan-700">Counter: {{ counter }}</h1>
+  <h1 class="text-7xl text-cyan-800">CounterSignal: {{ counterSignal() }}</h1>
+
+  <hr class="my-2">
+
+  <div class="inline-flex rounded-md shadow-xs pt-1">
+    <button type="button"
+            class="text-white bg-blue-700 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+            (click)="increaseBy(1)">+1</button>
+    <button type="button"
+            class="text-white bg-blue-700 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+            (click)="increaseBy(-1)">-1</button>
+    <button type="button"
+            class="text-white bg-blue-700 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+            (click)="resetCounter()">reset</button>
+  </div>
+
+
+
+  <hr class="my-2">
+  <hr class="my-2">
+
+  <h1>{{ name() }}</h1>
+
+  <dl>
+    <td>Nombre:</td>
+    <dd>{{ name() }}</dd>
+
+    <td>Edad:</td>
+    <dd>{{ age() }}</dd>
+
+    <td>heroDescription:</td>
+    <dd>{{ heroDescription() }}</dd>
+
+    <td>heroCapitalizado:</td>
+    <dd> {{ heroCapitalizado() }} </dd>
+
+    <td>heroCapitalizado con pipe:</td>
+    <dd> {{ name() |  uppercase }} </dd>
+  </dl>
+
+  <button (click)="changeHero()"
+          class="btn btn-primary mx-2">
+    Cambiar nombre
+  </button>
+
+  <button (click)="cambiarEdad()"
+          class="btn btn-primary">Cambiar edad</button>
+
+  <button (click)="resetForm()"
+          class="btn btn-primary mx-2">Reset</button>
+
+</section>

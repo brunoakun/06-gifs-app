@@ -1,0 +1,19 @@
+<h1>Dragonball SUPER PAGE</h1>
+<hr>
+
+<section class="row">
+
+  <!-- formulario -->
+  <div class="col-6">
+    <app-personaje-formaulario-component (newPersonaje)="dragonSrv.addPersonaje($event)">
+    </app-personaje-formaulario-component>
+  </div>
+
+  <!-- listado -->
+  <div class="col-6">
+    <app-personajes-list-Component [listNombre]="'Listado de personajes xxxx'"
+                                   [personajes]="dragonSrv.personajes()">
+    </app-personajes-list-Component>
+  </div>
+
+</section>

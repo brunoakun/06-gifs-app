@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive } from "@angular/router";
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 interface IMenuOpcion {
   icon: string;
@@ -27,6 +27,24 @@ export class MenuOpciones {
       label: 'Search',
       subLabel: 'Buscar gifs',
       route: '/dashboard/search',
+    },
+    {
+      icon: 'fa-solid fa-signal',
+      label: 'Signals',
+      subLabel: 'Signals',
+      route: '/dashboard/signals',
+    },
+    {
+      icon: 'fa-solid fa-dragon',
+      label: 'Dragon',
+      subLabel: 'Dragon Ball',
+      route: '/dashboard/dragonball',
+    },
+    {
+      icon: 'fa-solid fa-dragon',
+      label: 'Super Dragon',
+      subLabel: 'Dragon Ball SUPER',
+      route: '/dashboard/dragonball-super',
     },
   ];
 

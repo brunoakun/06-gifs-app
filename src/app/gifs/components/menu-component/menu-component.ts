@@ -6,7 +6,6 @@ import { MenuOpciones } from './menu-opciones/menu-opciones';
   selector: 'app-menu-component',
   imports: [MenuCabecera, MenuOpciones],
   templateUrl: './menu-component.html',
-  styleUrl: './menu-component.css',
 })
 export class MenuComponent {
 
